@@ -4,6 +4,8 @@
 
 **A high-speed, 6.3 MB open-source download manager for Windows built in Rust & `egui`.**
 
+<img width="1242" height="1005" alt="image" src="https://github.com/user-attachments/assets/760ce401-a7e0-4b75-9eeb-304848c4e9d4" />
+RAW IMAGE FOOTAGE NO EDITS,SAME FILE SAME INTERNET SAME START TIME BUT SWIFTCHUNK FINISHED WHILE IDM WAS ON 39%
 [![License: GPL v3](https://shields.io)](LICENSE)
 [![Platform: Windows x64](https://shields.io)](#installation)
 [![Release: Open Beta](https://shields.io)](../../releases)
@@ -35,6 +37,9 @@ Instead of downloading files over a single slow browser stream, SwiftChunk split
 - **Global Bandwidth Speed Limiter:** Cap transfer rates on the fly so gaming, video calls, and browsing stay responsive on shared networks.
 - **Expired Link Refresher:** Resume broken `403` / `410` downloads from their exact saved byte offsets by pasting a fresh link—no progress lost.
 - **Classic & Dark Themes:** Clean, high-density desktop layout with customizable Light, Dark, and System themes, batch URL import, and system tray support.
+<img width="1205" height="718" alt="image" src="https://github.com/user-attachments/assets/d1b61d10-cb1b-4cc5-ab6a-8336dc2e85c6" />
+<img width="1197" height="703" alt="image" src="https://github.com/user-attachments/assets/b8e26924-6a09-42d8-ac1d-7e6e82cee38f" />
+
 
 ---
 
@@ -48,6 +53,8 @@ Download managers handle your network traffic and files, so transparency comes f
 - **Official Upstream Binaries Only:** When downloading optional video engines (`yt-dlp.exe`, `deno.exe`, `ffmpeg.exe`), SwiftChunk fetches them directly from their official GitHub Releases repositories and verifies Windows `MZ` executable headers.
 
 ### Why Windows SmartScreen May Appear on First Run
+<img width="597" height="335" alt="image" src="https://github.com/user-attachments/assets/8adf675e-99e6-4a7b-bbbe-be3bd1377cf5" />
+
 Because SwiftChunk is an independent, free open-source project without a paid commercial code-signing certificate, Windows Defender SmartScreen may display an *"Unknown publisher"* warning the first time you run `SwiftChunk.exe`.
 - To launch, click **More info → Run anyway**, or [compile the `.exe` yourself](#-building-from-source) directly from the source code in under two minutes.
 
@@ -72,8 +79,11 @@ SwiftChunk includes a lightweight **Manifest V3** extension for **Google Chrome,
 
 1. Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
 2. Toggle **Developer mode** ON in the top-right corner.
-3. Click **Load unpacked** and select the **`extension`** folder included in your SwiftChunk download.
-4. Click the **SwiftChunk** icon in your browser toolbar to verify the green **Connected** status.
+<img width="1857" height="117" alt="image" src="https://github.com/user-attachments/assets/8695ad75-ac4b-4a39-8e77-6371eee13aee" />
+
+4. Click **Load unpacked** and select the **`extension`** folder included in your SwiftChunk download.
+5. Click the **SwiftChunk** icon in your browser toolbar to verify the green **Connected** status.
+<img width="430" height="257" alt="image" src="https://github.com/user-attachments/assets/66db2263-2e76-4cf5-a2ca-b7370c6b9c90" />
 
 ---
 
@@ -85,7 +95,7 @@ SwiftChunk includes a lightweight **Manifest V3** extension for **Google Chrome,
 
 ### Compile & Run
 ```bash
-git remote add origin https://github.com/mucyofrank/SwiftChunk.git
+git clone https://github.com/mucyofrank/SwiftChunk.git
 cd SwiftChunk
 cargo test
 cargo build --release
