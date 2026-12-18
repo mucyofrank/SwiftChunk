@@ -1,0 +1,11 @@
+# This machine has no Visual Studio C++ build tools, so Rust cannot link with
+# MSVC. These settings build for the GNU target using the linker and MinGW
+# import libraries bundled with rustup. On a machine with "Desktop development
+# with C++" installed you can delete this file and use the default MSVC target.
+[build]
+target = "x86_64-pc-windows-gnu"
+rustc-wrapper = "C:/Users/RCA/.cargo/bin/rustc-mingw-wrapper.exe"
+
+[target.x86_64-pc-windows-gnu]
+linker = "rust-lld"
+rustflags = ["-C", "link-self-contained=yes"]

@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        min-width: 200px;
+        padding: 12px;
+        font-family: sans-serif;
+        background: rgb(5, 5, 5);
+        color: white;
+      }
+      .connected {
+        color: #1a7f4b;
+        font-weight: bold;
+      }
+      .offline {
+        color: #c0272d;
+        font-weight: bold;
+      }
+      .toggle {
+        width: 100%;
+        margin: 8px 0;
+        padding: 6px;
+        border: 1px solid #0669f3;
+        border-radius: 10px;
+        background: white;
+      }
+      .button {
+        width: 100%;
+        padding: 8px;
+        background: #1667c8;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 13px;
+        cursor: pointer;
+        margin-top: 8px;
+      }
+      .button:hover {
+        background: #2b8cef;
+      }
+      .status {
+        margin-top: 8px;
+        font-size: 11px;
+        color: #969ca3;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="status">Connecting...</div>
+    <label style="display: block; margin: 8px 0">
+      <input type="checkbox" id="autoCatch" class="toggle" /> Auto-catch browser
+      downloads automatically
+    </label>
+    <button class="button" id="downloadCurrent">
+      Download Current Page as Video
+    </button>
+    <div class="status" id="statusText">SwiftChunk: Offline</div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

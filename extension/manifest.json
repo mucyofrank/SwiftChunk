@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "SwiftChunk Browser Integration",
+  "version": "1.0.0",
+  "description": "Auto-intercept downloads and detect web videos for SwiftChunk",
+  "permissions": [
+    "downloads",
+    "cookies",
+    "contextMenus",
+    "activeTab",
+    "tabs",
+    "storage",
+    "notifications"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:16800/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SwiftChunk"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
