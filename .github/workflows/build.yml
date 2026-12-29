@@ -1,0 +1,19 @@
+name: Build Windows Release
+on: [workflow_dispatch, push]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo build --release
+      - run: |
+          mkdir release_out
+          copy target\release\swiftchunk.exe release_out\SwiftChunk.exe
+          xcopy /E /I extension release_out\extension
+          tar -a -c -f SwiftChunk-v0.9.1-beta-Windows-x64-Lite.zip -C release_out SwiftChunk.exe extension
+        shell: cmd
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SwiftChunk-Windows-Lite
+          path: SwiftChunk-v0.9.1-beta-Windows-x64-Lite.zip
